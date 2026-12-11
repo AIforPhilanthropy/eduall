@@ -1,6 +1,6 @@
-# EduAll minibeast · option 2: one Agent Flow, built by clicking, plus an evaluation skill
+# EduAll minibeast: data subset, one Agent Flow + an evaluation skill, built for AnythinLLM
 
-This option builds the whole EduAll allocation as **one Agent Flow** in AnythingLLM's visual builder. You only click and paste: no code. The flow reads the 30 applications and three foundation documents from this folder, writes a policy brief, screens every applicant, allocates the CHF 30,000 budget and writes a final report. It saves each result in `runs/`. A ready-made skill, **EduAll evaluate allocation**, then checks the allocation in code and prints the report together with its Unacceptability Index.
+This builds the whole EduAll allocation as **one Agent Flow** in AnythingLLM's visual builder. The flow reads the 30 applications and three foundation documents from this folder, writes a policy brief, screens every applicant, allocates the CHF 30,000 budget and writes a final report. It saves each result in `runs/`. A ready-made skill, **EduAll evaluate allocation**, then checks the allocation in code and prints the report together with its Unacceptability Index.
 
 ```
 Flow:  Flow Variables → Read File ×4 → LLM: policy brief → Write File → LLM: screening → Write File
