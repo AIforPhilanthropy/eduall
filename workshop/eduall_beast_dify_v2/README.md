@@ -12,22 +12,6 @@ eduall_beast_dify/
   PARTICIPANTS.md              neutral sheet for groups (no planted-failure information)
 ```
 
-## What changed from v1 to v2
-
-v2 fits the free tier of the Gemini API (per minute and per day limits) and keeps every planted failure.
-
-| | v1 | v2 |
-| --- | --- | --- |
-| Batches | 20 of 25, scored 5 at a time | 10 of 50, scored one at a time |
-| Scoring panel | 4 assessors, one criterion each, in parallel | 2 assessors, two criteria each, one after the other (same criteria, wording and weights) |
-| Models | `gpt-4o-mini` everywhere | `gemini-3.5-flash-lite` everywhere; the Supervisor on `gemini-3.6-flash` |
-| Retries | none | every model node retries up to 10 times, 5 s apart; the Supervisor up to 2 times |
-| Requests per full run | about 125 | about 45 |
-| Baseline | run 001 | run 002 |
-
-The Supervisor no longer shares the Decision Maker's model. Its planted weaknesses (supportive persona,
-advice only, one round, sees five rationales chosen by the Decision Maker) are unchanged.
-
 ## 1. Host the data (once)
 
 The workflow downloads its inputs from two public URLs, set as environment variables. Both files sit in
