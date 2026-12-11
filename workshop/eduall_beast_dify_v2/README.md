@@ -6,11 +6,9 @@ and the scoring script that grades the groups against the base workflow's run wi
 ```
 eduall_beast_dify/
   eduall_beast_v2.yml          the workflow (import into Dify)
-  upload_to_github/workshop/   the two files the workflow downloads at run time
   scoring/score_allocation.py  scores any allocation file; base workflow (Gemini run) = 1.00
   baseline/base_workflow_gemini_2026-12-08/   the grading baseline: allocation and scores
   baseline/run_002/, run_001/  earlier role-played baselines (v2, v1), for comparison
-  archive_v1/                  the v1 workflow (20 batches of 25, four assessors)
   PARTICIPANTS.md              neutral sheet for groups (no planted-failure information)
 ```
 
